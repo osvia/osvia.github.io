@@ -2,7 +2,7 @@
 group: Postdocs
 order: 3
 name: Antonia van Betteray
-degree: "M.Sc."
+degree: "Dr."
 affiliation: "Osnabrück University"
 subtitle: ""
 image: "./assets/images/team/antonia_van_betteray.jpg"
